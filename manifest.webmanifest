@@ -1,0 +1,16 @@
+{
+  "id": "./?app=la-sante-nouvelle",
+  "name": "LA SANTÉ – Nouvelle boutique",
+  "short_name": "LA SANTÉ 2",
+  "description": "Nouvelle boutique LA SANTÉ",
+  "lang": "fr",
+  "start_url": "./?source=pwa-nouvelle",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f8f6",
+  "theme_color": "#116b43",
+  "icons": [
+    {"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
