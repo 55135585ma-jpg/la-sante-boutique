@@ -1,4 +1,4 @@
-const CACHE_NAME = 'la-sante-nouvelle-v1-20261208';
+const CACHE_NAME = 'la-sante-corrigee-unpkg-v2';
 self.addEventListener('install', event => {
   self.skipWaiting();
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(['./','./manifest.webmanifest','./icon-192.png','./icon-512.png'])));
