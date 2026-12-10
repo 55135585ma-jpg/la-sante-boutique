@@ -193,7 +193,7 @@ let lastRemoteRefresh=0;
 async function refreshRemoteOnReturn(){if(document.visibilityState==='hidden')return;const now=Date.now();if(now-lastRemoteRefresh<5000)return;lastRemoteRefresh=now;try{await loadRemote()}catch(e){console.warn('Actualisation Supabase impossible :',e)}}
 window.addEventListener('focus',refreshRemoteOnReturn);
 document.addEventListener('visibilitychange',refreshRemoteOnReturn);
-setInterval(()=>{if(document.visibilityState==='visible')refreshRemoteOnReturn()},300000);
+setInterval(()=>{if(document.visibilityState==='visible')refreshRemoteOnReturn()},600000);
 (async()=>{try{await loadRemote();lastRemoteRefresh=Date.now();trackEvent('PageView')}catch(e){console.error(e);$('countText').textContent='Impossible de charger les produits. Vérifiez la configuration Supabase.';alert('La boutique ne peut pas encore charger les produits en ligne. Exécutez d’abord le fichier setup_supabase.sql dans Supabase. Détail : '+e.message)}})();
 
 </script></body></html>
